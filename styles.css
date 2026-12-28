@@ -38,7 +38,7 @@ li {
 }
 
 .intro {
-    color: saddlebrown;;
+    color: maroon;
 }
 
 nav {
@@ -48,18 +48,13 @@ nav {
   max-width: 1500px;
 }
 
-
 .menu {
   list-style: none;
   display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
   justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
   padding: 0;
-}
-
-.menu a {
-    color: #7e54d3;
 }
 
 main {
@@ -80,9 +75,35 @@ footer {
 
 }
 
+.menu a {
+    color: #9370db;
+}
+
+/* Journey page */
+.timeline {
+    border-left: 3px solid #9370db;
+    padding-left: 16px;
+}
+
+.step {
+    border: 2px solid #c4a484;
+    padding: 0 16px;
+    margin-bottom: 16px;
+}
+
+h3 {
+    color: navy;
+}
+
+.checklist {
+    list-style: none;
+    padding: 0;
+}
+
+/* Projects page: future projects */
 .future-text {
-    color: darkgreen;;
-   
+    color: saddlebrown;
+    font-style: italic;
 }
 
 .future-list {
