@@ -6,7 +6,8 @@ body {
 header {
   background-color: #d6d2f5;
   padding: 16px;
-  border: 2px solid #c4a484;
+  border: 2px solid transparent;
+  border-radius: 12px;
   margin: 16px;
   max-width: 1500px;
 
@@ -43,7 +44,8 @@ li {
 
 nav {
   padding: 0 16px;
-  border: 2px solid #c4a484;
+  border: 2px solid transparent;
+  border-radius: 12px;
   margin: 16px;
   max-width: 1500px;
 }
@@ -60,7 +62,8 @@ nav {
 main {
   background-color: #d6d2f5;
   padding: 16px;
-  border: 2px solid #c4a484;
+  border: 2px solid transparent;
+  border-radius: 12px;
   margin: 16px;
   box-sizing: border-box;
   max-width: 1500px;
@@ -69,7 +72,8 @@ main {
 footer {
   background-color: #d6d2f5;
   padding: 16px;
-  border: 2px solid #c4a484;
+  border: 2px solid transparent;
+  border-radius: 12px;
   margin: 16px;
   max-width: 1500px;
 
@@ -85,19 +89,36 @@ footer {
     padding-left: 16px;
 }
 
+.step, .card, .checklist {
+    background-color: lavender;
+    border-radius: 12px;
+}
+
 .step {
-    border: 2px solid #c4a484;
-    padding: 0 16px;
-    margin-bottom: 16px;
+    padding: 1px 16px;
+    margin-bottom: 12px;
 }
 
 h3 {
     color: navy;
 }
 
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.card {
+    flex: 1 1 130px;
+    padding: 16px;
+    text-align: center;
+    font-size: 18px;
+}
+
 .checklist {
     list-style: none;
-    padding: 0;
+    padding: 16px;
 }
 
 /* Projects page: future projects */
